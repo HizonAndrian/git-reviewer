@@ -9,4 +9,5 @@ jobs:
     steps:
       - name: Print greeting
         # run / action
-        run: echo "Hello World"
+        run: |
+          echo "Hello World"
